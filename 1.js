@@ -11,7 +11,7 @@ window.addEventListener("load", function () {
     document.querySelector("#box2").addEventListener("click", function () {
         document.querySelector('#box1').style.backgroundColor = 'fuchsia';
         document.querySelector("#box1").innerHTML =
-            `<h3>${auto.merk} ${auto.model}</h3>
+            `<h3>${auto.merk} ${auto.model}</h3> 
              <p>Bouwjaar: ${auto.bouwjaar}</p>`;
     });
 
